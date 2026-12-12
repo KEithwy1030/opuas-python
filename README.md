@@ -1,6 +1,6 @@
 # opuas-python
 
-Lightweight, zero-dependency Python SDK for the **OpuAs Quantitative Football Data API** (`https://opuas.kaimoweb.cloud`).
+Lightweight, zero-dependency Python SDK for the **OpuAs Quantitative Football Data API** (`https://opuas.kaimoweb.cloud`?utm_source=github_python).
 
 ## Quickstart (No API Key Required for Public Sample)
 
@@ -15,7 +15,7 @@ print(sample["match"].keys())
 
 ## Authenticated Endpoints (7-Day Free Trial Key)
 
-Request a free 7-day read-only API key (`1,000 req/day`) at https://opuas.kaimoweb.cloud/#contact.
+Request a free 7-day read-only API key (`1,000 req/day`) at https://opuas.kaimoweb.cloud/#contact?utm_source=github_python.
 
 ```python
 from opuas import OpuAsClient
