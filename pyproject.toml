@@ -12,8 +12,8 @@ license = {text = "MIT"}
 dependencies = []
 
 [project.urls]
-Homepage = "https://opuas.kaimoweb.cloud/"
-Documentation = "https://opuas.kaimoweb.cloud/api-docs"
+Homepage = "https://opuas.kaimoweb.cloud/go/pypi"
+Documentation = "https://opuas.kaimoweb.cloud/go/pypi?to=docs"
 
 [tool.setuptools.packages.find]
 include = ["opuas*"]
