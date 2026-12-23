@@ -6,14 +6,14 @@ build-backend = "setuptools.build_meta"
 name = "opuas-python"
 version = "0.1.0"
 description = "Official Python client for OpuAs Quantitative Football Data API (xG, 3D spatial trajectories, 0'-90' win probabilities, entity map)."
-readme = "README.md"
+readme = "PYPI_README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
 dependencies = []
 
 [project.urls]
-Homepage = "https://opuas.kaimoweb.cloud/go/pypi"
-Documentation = "https://opuas.kaimoweb.cloud/go/pypi?to=docs"
+Homepage = "https://opuas.kaimoweb.cloud/football-data-api?utm_source=pypi_python"
+Documentation = "https://opuas.kaimoweb.cloud/guides/plot-pass-network-python?utm_source=pypi_python"
 
 [tool.setuptools.packages.find]
 include = ["opuas*"]
