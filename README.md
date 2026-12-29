@@ -13,14 +13,14 @@ sample = client.sample()
 print(sample["match"].keys())
 ```
 
-## Authenticated Endpoints (7-Day Free Trial Key)
+## Authenticated Endpoints (Free API Key)
 
-Request a free 7-day read-only API key (`1,000 req/day`) at https://opuas.kaimoweb.cloud/go/github_python.
+Get a free API key (**1,000 requests/day forever, no card**, last 30 days + live; optional 7-day evaluation trial at 5,000/day, last 90 days; paid plans from $29/mo; no odds data) at https://opuas.kaimoweb.cloud/go/github_python.
 
 ```python
 from opuas import OpuAsClient
 
-client = OpuAsClient(api_key="opuas_trial_...")
+client = OpuAsClient(api_key="opuas_...")
 feed = client.live_feed(status="live", limit=10)
 probs = client.probabilities(feed["matches"][0]["match_id"])
 emap = client.entity_map(entity_type="teams", query="Arsenal")
