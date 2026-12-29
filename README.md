@@ -46,3 +46,8 @@ Questions or a larger quota: **hannah@kaimoweb.cloud**
 - [K联赛数据 API（中文）](https://opuas.kaimoweb.cloud/zh/k-league-data-api?utm_source=seo_kw_zh_k_league_data_api_github_python) — K League 数据接入说明
 - [免费足球数据 API（中文）](https://opuas.kaimoweb.cloud/zh/free-football-data-api?utm_source=seo_kw_zh_free_football_data_api_github_python) — 免费额度与接入说明
 - [xG 数据 API（中文）](https://opuas.kaimoweb.cloud/zh/xg-data-api?utm_source=seo_kw_zh_xg_data_api_github_python) — 射门级 xG 与坐标数据
+
+## Also on RapidAPI
+
+- [OpuAs on RapidAPI](https://rapidapi.com/keithwyong/api/opuas) — full football data API (live win probability, shot-level xG with coordinates, pass networks); free tier 1,000 requests/day, no card.
+- [Live Win Probability API on RapidAPI](https://rapidapi.com/keithwyong/api/live-win-probability-api) — single-purpose live home/draw/away win probability endpoint.
