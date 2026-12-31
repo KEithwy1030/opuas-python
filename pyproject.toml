@@ -14,6 +14,11 @@ dependencies = []
 [project.urls]
 Homepage = "https://opuas.kaimoweb.cloud/football-data-api?utm_source=pypi_python"
 Documentation = "https://opuas.kaimoweb.cloud/guides/plot-pass-network-python?utm_source=pypi_python"
+"Live Win Probability API" = "https://opuas.kaimoweb.cloud/live-win-probability-api?utm_source=pypi_python"
+"xG API" = "https://opuas.kaimoweb.cloud/xg-api?utm_source=pypi_python"
+"Pass Network API" = "https://opuas.kaimoweb.cloud/pass-network-api?utm_source=pypi_python"
+"Free Tier" = "https://opuas.kaimoweb.cloud/free-live-win-probability-api?utm_source=pypi_python"
+Source = "https://github.com/KEithwy1030/opuas-python"
 
 [tool.setuptools.packages.find]
 include = ["opuas*"]
