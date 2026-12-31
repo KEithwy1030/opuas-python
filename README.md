@@ -32,6 +32,7 @@ Questions or a larger quota: **hannah@kaimoweb.cloud**
 
 - [Football Data API overview](https://opuas.kaimoweb.cloud/football-data-api?utm_source=github_python) — coverage, pricing (Free 1,000/day, no card), endpoints
 - [Live Win Probability API](https://opuas.kaimoweb.cloud/live-win-probability-api?utm_source=github_python) — minute-by-minute home/draw/away curve, backtestable history
+- [Free Live Win Probability API](https://opuas.kaimoweb.cloud/free-live-win-probability-api?utm_source=github_opuas-python) — free tier: 1,000 requests/day, no credit card, every endpoint; paid from $29/mo, no odds data
 - [xG API](https://opuas.kaimoweb.cloud/xg-api?utm_source=github_python) — every shot with xG, xGOT and coordinates
 - [Pass Network API](https://opuas.kaimoweb.cloud/pass-network-api?utm_source=github_python) — player nodes + weighted pass edges per match
 - [Historical football data buyout](https://opuas.kaimoweb.cloud/historical-football-data?utm_source=github_python) — one-time 2018-2026 archive (SQLite/Parquet), no subscription
